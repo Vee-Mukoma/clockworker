@@ -1,0 +1,24 @@
+{
+  "name": "clockworker",
+  "version": "1.0.0",
+  "description": "A lightweight time-tracking and invoicing application designed for freelancers and small agencies. Manage clients, track billable hours, generate invoices, monitor work, and convert currencies using live exchange rates. Built with vanilla JavaScript (ES modules), localStorage, and modern web technologies.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vee-Mukoma/clockworker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Vee-Mukoma/clockworker/issues"
+  },
+  "homepage": "https://github.com/Vee-Mukoma/clockworker#readme",
+  "devDependencies": {
+    "vite": "^8.4.1"
+  }
+}
